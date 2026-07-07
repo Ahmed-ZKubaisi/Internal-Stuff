@@ -2,7 +2,7 @@ const TOPICS = { end1: 'End 1', end2: 'End 2', end3: 'End 3' };
 const STORAGE_KEY = 'medquiz_excluded';
 
 const state = {
-  mode: 'flashcard',
+  mode: 'mcq',
   randomize: true,
   limit: 0,
   selectedTopics: Object.keys(TOPICS),
