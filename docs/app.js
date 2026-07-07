@@ -1,5 +1,57 @@
 const TOPICS = { end1: 'End 1', end2: 'End 2', end3: 'End 3' };
 const STORAGE_KEY = 'medquiz_excluded';
+const LANGUAGE_KEY = 'medquiz_language';
+
+const translations = {
+  en: {
+    badge: 'Clinical review',
+    title: 'MedQuiz',
+    subtitle: 'A simple set of past-end exam MCQs for med students and friends.',
+    start: 'Start quiz',
+    language: 'Language',
+    included: 'Included banks',
+    options: 'Session options',
+    randomize: 'Randomize questions',
+    limit: 'Limit',
+    hint: 'You can skip a question next time and it will be removed from future sessions.',
+    menu: 'Menu',
+    question: 'Question',
+    of: 'of',
+    skip: 'Skip this question next time',
+    sessionComplete: 'Session complete!',
+    total: 'Total',
+    correct: 'Correct',
+    wrong: 'Wrong',
+    review: 'Review wrong answers now?',
+    noBanks: 'Please start a fresh quiz session.',
+    noQuestions: 'No questions were available for the selected banks.',
+    noSelection: 'It includes a collection of previous MCQs from End exams.'
+  },
+  ar: {
+    badge: 'مراجعة سريرية',
+    title: 'مد كيوز',
+    subtitle: 'مجموعة بسيطة من أسئلة MCQ من امتحانات End للطلبة والأصدقاء.',
+    start: 'ابدأ الاختبار',
+    language: 'اللغة',
+    included: 'البنوك المضمّنة',
+    options: 'خيارات الجلسة',
+    randomize: 'ترتيب الأسئلة عشوائيًا',
+    limit: 'الحد',
+    hint: 'يمكنك تخطي سؤال في المرة القادمة وسيتم إزالته من الجلسات المستقبلية.',
+    menu: 'القائمة',
+    question: 'السؤال',
+    of: 'من',
+    skip: 'تخطي هذا السؤال في المرة القادمة',
+    sessionComplete: 'انتهت الجلسة!',
+    total: 'الإجمالي',
+    correct: 'الصحيح',
+    wrong: 'الخاطئ',
+    review: 'هل تريد مراجعة الأسئلة الخاطئة الآن؟',
+    noBanks: 'يرجى بدء جلسة اختبار جديدة.',
+    noQuestions: 'لا توجد أسئلة متاحة في البنوك المختارة.',
+    noSelection: 'تتضمن مجموعة من أسئلة MCQ السابقة من امتحانات End.'
+  }
+};
 
 const state = {
   mode: 'mcq',
@@ -13,8 +65,13 @@ const state = {
   markExcl: false,
   answered: false,
   excluded: new Set(),
-  currentView: 'menu'
+  currentView: 'menu',
+  language: 'en'
 };
+
+function t(key) {
+  return (translations[state.language] && translations[state.language][key]) || translations.en[key] || key;
+}
 
 function hashQuestion(q) {
   const seed = `${q.q || ''}|${q.a || ''}`;
@@ -36,8 +93,27 @@ function loadExcluded() {
   }
 }
 
+function loadLanguage() {
+  try {
+    const raw = localStorage.getItem(LANGUAGE_KEY);
+    return raw === 'ar' ? 'ar' : 'en';
+  } catch {
+    return 'en';
+  }
+}
+
 function saveExcluded() {
   localStorage.setItem(STORAGE_KEY, JSON.stringify([...state.excluded]));
+}
+
+function saveLanguage() {
+  localStorage.setItem(LANGUAGE_KEY, state.language);
+}
+
+function applyLanguage() {
+  document.documentElement.lang = state.language;
+  document.documentElement.dir = state.language === 'ar' ? 'rtl' : 'ltr';
+  document.title = state.language === 'ar' ? 'مد كيوز' : 'MedQuiz';
 }
 
 async function loadQuestions(topic) {
@@ -50,88 +126,84 @@ async function loadQuestions(topic) {
 
 function renderApp() {
   const app = document.getElementById('app');
+  applyLanguage();
+
   if (state.currentView === 'menu') {
     app.innerHTML = `
-      <div class="card">
-        <header>
+      <div class="card hero-card">
+        <header class="hero-header">
           <div>
-            <div class="badge">Clinical Review</div>
-            <h1>MedQuiz</h1>
+            <div class="badge">${t('badge')}</div>
+            <h1>${t('title')}</h1>
           </div>
-          <button class="btn-primary" id="startBtn">Start</button>
+          <div class="hero-actions">
+            <button class="btn-secondary" id="langBtn">${state.language === 'en' ? 'العربية' : 'English'}</button>
+            <button class="btn-primary" id="startBtn">${t('start')}</button>
+          </div>
         </header>
 
-        <div class="toggle-row">
-          <button class="${state.mode === 'flashcard' ? 'btn-primary' : ''}" data-mode="flashcard">Flashcard</button>
-          <button class="${state.mode === 'mcq' ? 'btn-primary' : ''}" data-mode="mcq">MCQ</button>
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>${t('included')}</h3>
+            <div class="chip-row">
+              ${Object.entries(TOPICS).map(([key, label]) => `<span class="chip">${label}</span>`).join('')}
+            </div>
+            <p class="small">${t('noSelection')}</p>
+          </div>
+
+          <div class="info-card">
+            <h3>${t('options')}</h3>
+            <label class="toggle-item">
+              <input type="checkbox" id="randomize" ${state.randomize ? 'checked' : ''} />
+              <span>${t('randomize')}</span>
+            </label>
+            <label class="toggle-item">
+              <span>${t('limit')}</span>
+              <input type="number" id="limit" min="0" value="${state.limit}" />
+            </label>
+          </div>
         </div>
 
-        <div class="checkbox-list" id="topics"></div>
-
-        <div class="row">
-          <label><input type="checkbox" id="randomize" ${state.randomize ? 'checked' : ''} /> Randomize</label>
-          <label>Limit <input type="number" id="limit" min="0" value="${state.limit}" style="width:70px" /></label>
-        </div>
-
-        <p class="small">Tap “Skip this question next time” to exclude it from future sessions.</p>
+        <p class="small">${t('hint')}</p>
+        <div class="footer-credit">Website by Ahmed Zeyad Al-Kubaisi</div>
       </div>
     `;
 
-    const topicsEl = document.getElementById('topics');
-    topicsEl.innerHTML = Object.entries(TOPICS).map(([key, label]) => `
-      <label class="checkbox-item">
-        <input type="checkbox" value="${key}" ${state.selectedTopics.includes(key) ? 'checked' : ''} />
-        <span>${label}</span>
-      </label>
-    `).join('');
-
     document.getElementById('startBtn').onclick = startSession;
-    document.querySelectorAll('[data-mode]').forEach((btn) => {
-      btn.onclick = () => {
-        state.mode = btn.getAttribute('data-mode');
-        renderApp();
-      };
-    });
+    document.getElementById('langBtn').onclick = () => {
+      state.language = state.language === 'en' ? 'ar' : 'en';
+      saveLanguage();
+      renderApp();
+    };
     document.getElementById('randomize').onchange = (e) => {
       state.randomize = e.target.checked;
     };
     document.getElementById('limit').onchange = (e) => {
       state.limit = Number(e.target.value || 0);
     };
-    topicsEl.querySelectorAll('input').forEach((cb) => {
-      cb.onchange = () => {
-        const values = [...topicsEl.querySelectorAll('input:checked')].map((x) => x.value);
-        state.selectedTopics = values;
-      };
-    });
     return;
   }
 
   if (state.currentView === 'quiz') {
     app.innerHTML = `
       <div class="card question-card">
-        <header>
+        <header class="quiz-header">
           <div>
-            <div class="badge">${state.mode === 'flashcard' ? 'Flashcard' : 'MCQ'}</div>
-            <h2>Question ${state.idx}/${state.pool.length}</h2>
+            <div class="badge">MCQ</div>
+            <h2>${t('question')} ${state.idx}/${state.pool.length}</h2>
           </div>
-          <button class="btn-danger" id="menuBtn">Menu</button>
+          <button class="btn-danger" id="menuBtn">${t('menu')}</button>
         </header>
+
+        <div class="progress-bar" aria-hidden="true">
+          <div class="progress-fill" style="width:${(state.idx / Math.max(state.pool.length, 1)) * 100}%"></div>
+        </div>
+
         <div class="question-text">${state.current.q}</div>
-        ${state.mode === 'flashcard' ? `
-          <div class="answer-box" id="answerBox">${state.revealed ? state.current.a : ''}</div>
-          <div class="row">
-            <label><input type="checkbox" id="skipBox" ${state.markExcl ? 'checked' : ''} /> Skip this question next time</label>
-          </div>
-          <div class="row" style="margin-top:12px">
-            <button class="btn-primary" id="actionBtn">${state.revealed ? 'Next' : 'Reveal Answer'}</button>
-          </div>
-        ` : `
-          <div id="options"></div>
-          <div class="row" style="margin-top:10px">
-            <label><input type="checkbox" id="skipBox" ${state.markExcl ? 'checked' : ''} /> Skip this question next time</label>
-          </div>
-        `}
+        <div id="options"></div>
+        <div class="row" style="margin-top:12px">
+          <label class="checkbox-item"><input type="checkbox" id="skipBox" ${state.markExcl ? 'checked' : ''} /> <span>${t('skip')}</span></label>
+        </div>
       </div>
     `;
 
@@ -147,19 +219,7 @@ function renderApp() {
       };
     }
 
-    if (state.mode === 'flashcard') {
-      const actionBtn = document.getElementById('actionBtn');
-      actionBtn.onclick = () => {
-        if (!state.revealed) {
-          state.revealed = true;
-          renderApp();
-        } else {
-          nextQuestion();
-        }
-      };
-    } else {
-      renderMCQ();
-    }
+    renderMCQ();
   }
 }
 
@@ -203,7 +263,6 @@ function nextQuestion() {
     saveExcluded();
   }
   state.markExcl = false;
-  state.revealed = false;
   state.answered = false;
 
   if (state.idx >= state.pool.length) {
@@ -219,7 +278,7 @@ function nextQuestion() {
 async function startSession() {
   const selected = state.selectedTopics;
   if (!selected.length) {
-    alert('Please select at least one question bank.');
+    alert(t('noBanks'));
     return;
   }
 
@@ -237,7 +296,7 @@ async function startSession() {
   }
 
   if (!pool.length) {
-    alert('No questions found for the selected banks.');
+    alert(t('noQuestions'));
     return;
   }
 
@@ -256,8 +315,8 @@ function finishSession() {
   const total = state.pool.length;
   const wrong = state.wrong.length;
   const right = total - wrong;
-  const summary = `Session complete!\n\nTotal: ${total}\nCorrect: ${right}\nWrong: ${wrong}`;
-  const review = confirm(`${summary}\n\nReview wrong answers now?`);
+  const summary = `${t('sessionComplete')}\n\n${t('total')}: ${total}\n${t('correct')}: ${right}\n${t('wrong')}: ${wrong}`;
+  const review = confirm(`${summary}\n\n${t('review')}`);
   if (review && state.wrong.length) {
     state.pool = [...state.wrong, ...state.pool.filter((q) => !state.wrong.includes(q))];
     state.wrong = [];
@@ -271,6 +330,7 @@ function finishSession() {
 }
 
 function init() {
+  state.language = loadLanguage();
   state.excluded = loadExcluded();
   renderApp();
   if ('serviceWorker' in navigator) {
