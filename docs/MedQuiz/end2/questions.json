@@ -1,0 +1,119 @@
+[
+  {
+    "q": "Linea nigra is a hyperpigmentation change commonly associated with which of the following conditions?",
+    "a": "Pregnancy",
+    "wrong": [
+      "Gross ascites",
+      "Liver cirrhosis",
+      "Cushing syndrome"
+    ]
+  },
+  {
+    "q": "Cyanosis that is promptly relieved by the administration of supplemental oxygen is most likely due to:",
+    "a": "Primary lung disease",
+    "wrong": [
+      "An anatomic right-to-left shunt",
+      "Methemoglobinemia",
+      "Severe polycythemia"
+    ]
+  },
+  {
+    "q": "Which of the following neoplastic conditions specifically and primarily targets the lymph node system?",
+    "a": "Lymphoma",
+    "wrong": [
+      "Leukemia",
+      "Multiple myeloma",
+      "Hemophilia"
+    ]
+  },
+  {
+    "q": "All of the following cardiovascular anomalies are classic causes of a pansystolic (holosystolic) murmur EXCEPT:",
+    "a": "Aortic regurgitation",
+    "wrong": [
+      "Ventricular septal defect",
+      "Tricuspid regurgitation",
+      "Mitral regurgitation"
+    ]
+  },
+  {
+    "q": "Which of the following systemic conditions is a recognized extraintestinal cause of digital clubbing?",
+    "a": "Inflammatory bowel disease (IBD)",
+    "wrong": [
+      "Osteoarthritis",
+      "Chronic cholecystitis",
+      "Primary hypothyroidism"
+    ]
+  },
+  {
+    "q": "In an ambulatory (walking) patient, dependent subcutaneous edema accumulates first in which anatomical area?",
+    "a": "Ankles",
+    "wrong": [
+      "Sacrum",
+      "Face",
+      "Lumbar region"
+    ]
+  },
+  {
+    "q": "What specific classification of pain is characteristically seen in patients suffering from diabetic neuropathy?",
+    "a": "Neuropathic pain",
+    "wrong": [
+      "Purely psychogenic pain",
+      "Isolated inflammatory joint pain",
+      "Nociceptive visceral pain"
+    ]
+  },
+  {
+    "q": "Which provocative physical examination maneuvers are standardly utilized to screen for carpal tunnel syndrome?",
+    "a": "Both Phalen test and Tinel sign",
+    "wrong": [
+      "Phalen test exclusively",
+      "Tinel sign exclusively",
+      "Neither test is clinically useful"
+    ]
+  },
+  {
+    "q": "What is the standard medical unit of measurement used worldwide for recording arterial blood pressure?",
+    "a": "mmHg",
+    "wrong": [
+      "mm H2O",
+      "cmHg",
+      "atm"
+    ]
+  },
+  {
+    "q": "On pulmonary auscultation, the presence of distinct bronchial breathing over the lung periphery is most commonly associated with:",
+    "a": "Lung consolidation",
+    "wrong": [
+      "Acute bronchial asthma",
+      "Uncomplicated chronic bronchitis",
+      "Large pleural effusion"
+    ]
+  },
+  {
+    "q": "In the clinical evaluation of lymphadenopathy, infectious mononucleosis is classified under which etiology?",
+    "a": "Common infection",
+    "wrong": [
+      "Uncommon or rare infection",
+      "Primary功 autoimmune disease",
+      "Hematologic malignancy"
+    ]
+  },
+  {
+    "q": "A documented drop in systemic blood pressure of more than 20 mmHg systolic or 10 mmHg diastolic upon changing from a supine to a standing position confirms:",
+    "a": "Postural (orthostatic) hypotension",
+    "wrong": [
+      "Anaphylactic shock",
+      "Essential systemic hypertension",
+      "Acute decompensated heart failure"
+    ]
+  },
+  {
+    "q": "What are the classic \"5 F\" causes responsible for producing a generalized, symmetrically distended abdomen?",
+    "a": "Fat, Feces, Flatus, Fetus, and Fluid",
+    "wrong": [
+      "Fat, Fibrosis, Flatus, Fetus, and Food",
+      "Fluid, Fibrosis, Feces, Flatus, and Foreign Body",
+      "Fat, Fluid, Flatus, Feces, and Foreign Body"
+    ]
+  }
+]

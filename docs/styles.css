@@ -1,0 +1,123 @@
+:root {
+  color-scheme: dark;
+  --bg: #0f1117;
+  --panel: #191c26;
+  --border: #252a38;
+  --accent: #4f8ef7;
+  --accent2: #2ecc71;
+  --wrong: #e74c3c;
+  --text: #e8ecf4;
+  --subtext: #7a8499;
+  --reveal: #f39c12;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button, input, select { font: inherit; }
+
+#app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+}
+
+h1, h2, h3, p { margin-top: 0; }
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.badge {
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  color: var(--text);
+  background: var(--panel);
+}
+
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-warn { background: var(--reveal); color: #fff; }
+.btn-danger { background: var(--wrong); color: #fff; }
+.btn-success { background: var(--accent2); color: #111; }
+
+.toggle-row, .option-row, .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+.checkbox-list { display: grid; gap: 8px; margin: 10px 0 14px; }
+.checkbox-item { display: flex; align-items: center; gap: 8px; }
+
+.question-card {
+  padding: 18px;
+  margin-top: 12px;
+}
+
+.question-text {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.answer-box {
+  padding: 12px;
+  background: rgba(255,255,255,0.03);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  min-height: 52px;
+  margin: 12px 0;
+}
+
+.option-btn {
+  width: 100%;
+  text-align: left;
+  padding: 12px;
+  margin: 8px 0;
+  background: var(--panel);
+  border: 1px solid var(--border);
+}
+.option-btn.correct { background: var(--accent2); color: #111; }
+.option-btn.wrong { background: var(--wrong); color: #fff; }
+.option-btn:disabled { opacity: 0.95; cursor: default; }
+
+.small { color: var(--subtext); font-size: 0.95rem; }
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.modal .card { width: min(100%, 420px); }
+
+@media (min-width: 700px) {
+  #app { padding: 24px; }
+  .question-text { font-size: 1.4rem; }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "MedQuiz",
+  "short_name": "MedQuiz",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#0f1117",
+  "description": "Flashcard and MCQ study app"
+}

@@ -1,0 +1,407 @@
+[
+  {
+    "q": "Hyperpyrexia is defined as a body temperature higher than:",
+    "a": "41.1°C",
+    "wrong": [
+      "38°C",
+      "39°C",
+      "40°C"
+    ]
+  },
+  {
+    "q": "Clinical jaundice becomes visible when the serum bilirubin level is:",
+    "a": ">2 mg/dL",
+    "wrong": [
+      ">1 mg/dL",
+      ">3 mg/dL",
+      ">5 mg/dL"
+    ]
+  },
+  {
+    "q": "Anuria is formally defined as a daily urine output less than:",
+    "a": "100 mL/day",
+    "wrong": [
+      "0 mL/day",
+      "200 mL/day",
+      "500 mL/day"
+    ]
+  },
+  {
+    "q": "Which of the following conditions typically presents with a sudden onset of severe pain?",
+    "a": "Myocardial infarction",
+    "wrong": [
+      "Osteoarthritis",
+      "Chronic pancreatitis",
+      "Peptic ulcer"
+    ]
+  },
+  {
+    "q": "Physiological bradycardia is most commonly observed in which of the following groups?",
+    "a": "Athletes",
+    "wrong": [
+      "Heart failure patients",
+      "Hypothyroidism patients",
+      "Anemia patients"
+    ]
+  },
+  {
+    "q": "Elevated serum levels of Alanine Aminotransferase (ALT) and Aspartate Aminotransferase (AST) primarily indicate:",
+    "a": "Hepatocellular injury",
+    "wrong": [
+      "Renal failure",
+      "Hemolysis",
+      "Primary cardiac disease"
+    ]
+  },
+  {
+    "q": "An irregularly irregular heart rhythm is a defining clinical characteristic of:",
+    "a": "Atrial fibrillation",
+    "wrong": [
+      "Sinus bigeminy",
+      "Ventricular tachycardia",
+      "Sinus arrhythmia"
+    ]
+  },
+  {
+    "q": "Which of the following parameters is traditionally NOT considered one of the classic four vital signs?",
+    "a": "Oxygen saturation",
+    "wrong": [
+      "Pulse",
+      "Blood pressure",
+      "Temperature"
+    ]
+  },
+  {
+    "q": "Anemia is frequently secondary to or associated with which type of system pathology listed below?",
+    "a": "GIT disease",
+    "wrong": [
+      "Pneumonia",
+      "Migraine",
+      "Acute renal failure"
+    ]
+  },
+  {
+    "q": "What is the most common viral cause of generalized or localized lymph node enlargement?",
+    "a": "Common cold",
+    "wrong": [
+      "Malignancy",
+      "Tuberculosis",
+      "Autoimmune disease"
+    ]
+  },
+  {
+    "q": "Which type of tumor specifically primarily affects blood-forming cells and the bone marrow?",
+    "a": "Leukemia",
+    "wrong": [
+      "Lymphoma",
+      "Sarcoma",
+      "Carcinoma"
+    ]
+  },
+  {
+    "q": "In bedridden or immobilized patients, dependent subcutaneous pitting edema is best assessed over the:",
+    "a": "Sacrum",
+    "wrong": [
+      "Ankles",
+      "Tibia",
+      "Hands"
+    ]
+  },
+  {
+    "q": "The production of yellow or green-tinged sputum by a patient most reliably indicates:",
+    "a": "Infection",
+    "wrong": [
+      "Allergy",
+      "Smoking",
+      "Non-specific irritation"
+    ]
+  },
+  {
+    "q": "Which of the following pharmacological drug classes is a well-known cause of drug-induced chronic dry cough?",
+    "a": "ACE inhibitors",
+    "wrong": [
+      "Beta blockers",
+      "Calcium channel blockers",
+      "Diuretics"
+    ]
+  },
+  {
+    "q": "In history taking, evaluating a patient's family history is primarily critical to uncover:",
+    "a": "Hereditary diseases",
+    "wrong": [
+      "The patient's day-to-day lifestyle",
+      "Building general clinical rapport",
+      "Strictly sex-related diseases"
+    ]
+  },
+  {
+    "q": "How is asymptomatic microscopic hematuria most effectively detected during a screening?",
+    "a": "Urine dipstick",
+    "wrong": [
+      "Urine culture",
+      "Renal ultrasound",
+      "Naked eye inspection"
+    ]
+  },
+  {
+    "q": "An elderly man presenting with dysphagia for solids that gradually progresses to involve liquids is highly suspicious for:",
+    "a": "Esophageal & Upper gastric carcinoma",
+    "wrong": [
+      "Achalasia",
+      "Diffuse esophageal spasm",
+      "Uncomplicated GERD"
+    ]
+  },
+  {
+    "q": "A classic swan-neck deformity of the fingers is a characteristic feature of:",
+    "a": "Rheumatoid arthritis",
+    "wrong": [
+      "Osteoarthritis",
+      "Gouty tophi",
+      "Chronic hepatitis"
+    ]
+  },
+  {
+    "q": "Heberden's nodes form characteristically on which specific joints of the hand?",
+    "a": "Distal interphalangeal (DIP) joints",
+    "wrong": [
+      "Proximal interphalangeal (PIP) joints",
+      "Metacarpophalangeal (MCP) joints",
+      "Wrist joints"
+    ]
+  },
+  {
+    "q": "Palmar erythema characteristically appears on which parts of the hand?",
+    "a": "Thenar and hypothenar eminences",
+    "wrong": [
+      "Fingertips exclusively",
+      "Dorsum of the hand",
+      "Volar surface of the wrist"
+    ]
+  },
+  {
+    "q": "What is the underlying endocrine mechanism responsible for gynecomastia in patients with chronic liver disease?",
+    "a": "Excess circulating estrogen",
+    "wrong": [
+      "Increased testosterone production",
+      "Decreased systemic estrogen",
+      "Increased baseline cortisol levels"
+    ]
+  },
+  {
+    "q": "The clinical sign known as 'fetor hepaticus' refers to which unique physical finding?",
+    "a": "A sweet, musty breath odor",
+    "wrong": [
+      "A sharp fruity odor",
+      "A garlic-like odor",
+      "A distinct metallic odor"
+    ]
+  },
+  {
+    "q": "A hepatic flap (asterixis) occurs characteristically during which clinical manifestation of liver failure?",
+    "a": "Hepatic encephalopathy",
+    "wrong": [
+      "Acute uncomplicated hepatitis",
+      "Isolated fatty liver",
+      "Compensated cirrhosis without encephalopathy"
+    ]
+  },
+  {
+    "q": "Digital clubbing is best visualized and assessed by evaluating the anatomy of the:",
+    "a": "Nail bed",
+    "wrong": [
+      "Palm lines",
+      "Wrist crease",
+      "Ventral forearm"
+    ]
+  },
+  {
+    "q": "Comprehensive history taking is highly critical for all of the following aspects of care EXCEPT:",
+    "a": "Establishing a definitive differential diagnosis automatically across every single disease spectrum",
+    "wrong": [
+      "Formulating an accurate final diagnosis",
+      "Guiding clinical management",
+      "Tracing the timeline and progression of the disease"
+    ]
+  },
+  {
+    "q": "Which of the following is NOT considered a fundamental component of the introductory personal data session?",
+    "a": "History of blood transfusions",
+    "wrong": [
+      "Patient age",
+      "Full name",
+      "Current occupation"
+    ]
+  },
+  {
+    "q": "Which of the following acts as the most critical primary tool when performing a clinical assessment of a patient's pain history?",
+    "a": "Detailed history taking",
+    "wrong": [
+      "Advanced diagnostic imaging",
+      "Comprehensive laboratory profiles",
+      "Diagnostic laparoscopy"
+    ]
+  },
+  {
+    "q": "By definition, physical or visceral pain lasting continuously for more than 3 months is categorized as:",
+    "a": "Chronic pain",
+    "wrong": [
+      "Acute pain",
+      "Subacute pain",
+      "Referred pain"
+    ]
+  },
+  {
+    "q": "A patient presenting with prominent night sweats, persistent fevers, and tender, inflamed lymph nodes strongly suggests:",
+    "a": "Cancer or serious systemic infection",
+    "wrong": [
+      "Congestive heart failure (CHF)",
+      "Isolated iron deficiency anemia",
+      "None of the above"
+    ]
+  },
+  {
+    "q": "Rheumatoid Arthritis (RA) primarily attacks and causes chronic inflammation within the:",
+    "a": "Tissue surrounding joints (synovium)",
+    "wrong": [
+      "Deep lymph nodes",
+      "Cardiac valves",
+      "Isolated skeletal tendons"
+    ]
+  },
+  {
+    "q": "According to your documentation, what is the most common precipitating cause of postural (orthostatic) hypotension?",
+    "a": "Dehydration",
+    "wrong": [
+      "Excess circulating noradrenaline",
+      "Chronic cardiac failure",
+      "Acute ischemic stroke"
+    ]
+  },
+  {
+    "q": "A severely hollowed, scaphoid abdomen contour is classically seen in which patient scenarios?",
+    "a": "Severe starvation or advanced malignancy",
+    "wrong": [
+      "Morbid obesity",
+      "Gross ascites",
+      "Third-trimester pregnancy"
+    ]
+  },
+  {
+    "q": "An abnormally slow, depressed respiratory rate is medically termed as:",
+    "a": "Bradypnea",
+    "wrong": [
+      "Tachypnea",
+      "Dyspnea",
+      "Apnea"
+    ]
+  },
+  {
+    "q": "Palpating an abdominal or systemic mass that is completely fixed to surrounding structure strongly suggests:",
+    "a": "All of the above (Severe chronic inflammation, retroperitoneal origin, or malignancy)",
+    "wrong": [
+      "Severe chronic inflammation exclusively",
+      "An isolated retroperitoneal origin exclusively",
+      "Malignancy exclusively"
+    ]
+  },
+  {
+    "q": "Which patient position or physical adjustment is a hallmark behavioral indicator of orthopnea?",
+    "a": "Assuming a semi-sitting or propped-up position",
+    "wrong": [
+      "Lying completely flat or supine",
+      "Leaning forward while standing",
+      "Adopting a flat lateral decubitus position"
+    ]
+  },
+  {
+    "q": "Statistically, what represents the single most common cause of visible mucocutaneous pallor?",
+    "a": "Anemia",
+    "wrong": [
+      "Hypovolemic shock",
+      "Active systemic infection",
+      "Acute viral hepatitis"
+    ]
+  },
+  {
+    "q": "Which of the following hepatobiliary structural issues leads directly to the passage of distinctly pale stools?",
+    "a": "Complete biliary obstruction",
+    "wrong": [
+      "Intravascular hemolysis",
+      "Isolated liver abscess",
+      "Acute localized gastrointestinal infection"
+    ]
+  },
+  {
+    "q": "Which clinical states are classic causes of an abnormally low Jugular Venous Pressure (JVP)?",
+    "a": "Dehydration and acute hemorrhage",
+    "wrong": [
+      "Congestive heart failure",
+      "Systemic fluid overload",
+      "Massive pericardial effusion"
+    ]
+  },
+  {
+    "q": "The distinct 'a' wave observed within a normal Jugular Venous Pulse (JVP) waveform corresponds directly to:",
+    "a": "Right atrial contraction",
+    "wrong": [
+      "Ventricular contraction",
+      "The mechanical opening of the tricuspid valve",
+      "Passive venous filling of the atrium"
+    ]
+  },
+  {
+    "q": "When thoroughly palpating and describing peripheral lymph nodes, which set of parameters must always be recorded?",
+    "a": "Anatomical site, size, consistency, and presence of tenderness",
+    "wrong": [
+      "Skin color and localized borders exclusively",
+      "Surface temperature and superficial color variations",
+      "Estimated depth, total surface area, and palpable structural pulsation"
+    ]
+  },
+  {
+    "q": "Which statement precisely describes the phenomenon known as Kussmaul's sign?",
+    "a": "A paradoxical rise in Jugular Venous Pressure (JVP) during inspiration",
+    "wrong": [
+      "A normal drop in JVP during deep inspiration",
+      "A transient rise in JVP observed purely during forced expiration",
+      "Severe collapse of the neck veins secondary to acute dehydration"
+    ]
+  },
+  {
+    "q": "Which of the following pulmonary conditions is a classic respiratory cause of frank hemoptysis?",
+    "a": "Tuberculosis",
+    "wrong": [
+      "Uncomplicated asthma",
+      "Primary upper GIT disease",
+      "Simple mild acute bronchitis"
+    ]
+  },
+  {
+    "q": "Which condition is characterized by a classic triphasic color change of the extremities (white to blue to red)?",
+    "a": "Raynaud's phenomenon",
+    "wrong": [
+      "Systemic Lupus Erythematosus (SLE)",
+      "Systemic vasculitis",
+      "Dermatomyositis"
+    ]
+  },
+  {
+    "q": "A patient presents with joint pain involving multiple joints that disappears entirely after a short period, then recurs in completely different joint spaces with entirely normal laboratory panels. This pattern is best classified as:",
+    "a": "Remitting and relapsing",
+    "wrong": [
+      "Chronic progressive",
+      "Hyperacute transient",
+      "Primary degenerative"
+    ]
+  },
+  {
+    "q": "A 47-year-old male presents with acute, excruciating flank pain that radiates downwards into his groin. This classic radiation pattern is highly indicative of:",
+    "a": "A ureteric stone",
+    "wrong": [
+      "Acute appendicitis",
+      "Acute cholecystitis",
+      "Acute pancreatitis"
+    ]
+  }
+]

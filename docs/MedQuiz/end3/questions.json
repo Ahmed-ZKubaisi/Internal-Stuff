@@ -1,0 +1,398 @@
+[
+  {
+    "q": "Comprehensive history taking is essential for which of the following clinical purposes?",
+    "a": "Provide insight into severity and temporal evolution of illness",
+    "wrong": [
+      "Replace physical examination entirely",
+      "Diagnose all genetic disorders automatically",
+      "Eliminate the need for diagnostic tests"
+    ]
+  },
+  {
+    "q": "Which of the following elements is standardly NOT considered a component of a patient's social history?",
+    "a": "Past hospitalizations",
+    "wrong": [
+      "Current or past occupation",
+      "Marital status and number of children",
+      "Number of smoked cigarette packs per year"
+    ]
+  },
+  {
+    "q": "A patient with a history of a previous rheumatic fever infection presents with documented mitral valve disease and an audible murmur. Which part of the history interview should have primarily captured this pre-existing condition?",
+    "a": "Past medical history",
+    "wrong": [
+      "Personal data",
+      "Drug history",
+      "Family history"
+    ]
+  },
+  {
+    "q": "A patient presents with acute stomach pain of 2 days' duration. To best understand the timeline and nature of the chief complaint, what is the most appropriate next step for the physician?",
+    "a": "Ask the patient to tell the story from the beginning in his own words",
+    "wrong": [
+      "Instruct the patient to try to localize the pain with exactly one finger",
+      "Ask a closed-ended question whether the pain is strictly sharp or dull",
+      "Immediately assess the pain score on a scale from 1 to 10"
+    ]
+  },
+  {
+    "q": "A patient develops a generalized skin rash and acute breathing difficulty immediately after starting a new medication. Under which specific section of the medical history should this phenomenon be documented?",
+    "a": "Drug allergies",
+    "wrong": [
+      "Adverse drug reaction",
+      "Drug side effects",
+      "Drug toxicity"
+    ]
+  },
+  {
+    "q": "A patient experiences a severe difficulty in breathing when adopting a flat, supine position that is promptly relieved by sitting upright. What specific type of dyspnea is described?",
+    "a": "Orthopnea",
+    "wrong": [
+      "Paroxysmal nocturnal dyspnea",
+      "Trepopnea",
+      "Platypnea"
+    ]
+  },
+  {
+    "q": "A patient suddenly awakens gasping for air after 2 to 3 hours of sleep, accompanied by coughing up frothy, pink-tinged sputum. What is the most likely underlying cardiovascular cause?",
+    "a": "Congestive heart failure",
+    "wrong": [
+      "Acute bronchial asthma",
+      "Pulmonary embolism",
+      "Severe pneumonia"
+    ]
+  },
+  {
+    "q": "What is the primary underlying physiological mechanism responsible for Paroxysmal Nocturnal Dyspnea (PND)?",
+    "a": "Pulmonary congestion due to recurrent fluid shifts",
+    "wrong": [
+      "Acute bronchospasm triggered during deep sleep stages",
+      "Severe gastric reflux irritation in the supine position",
+      "Central sleep apnea secondary to brainstem hypoperfusion"
+    ]
+  },
+  {
+    "q": "A heavy chest pain accompanied by a profound sensation of crushing tightness that radiates down the left arm and into the jaw is highly characteristic of:",
+    "a": "Myocardial ischemia (MI)",
+    "wrong": [
+      "Acute pericarditis",
+      "Pulmonary embolism",
+      "Gastroesophageal reflux disease (GERD)"
+    ]
+  },
+  {
+    "q": "Visceral pain that originates in the epigastrium and radiates directly through to the back is most clinically characteristic of:",
+    "a": "Pancreatitis",
+    "wrong": [
+      "Acute myocardial infarction",
+      "Perforated peptic ulcer",
+      "Acute biliary colic"
+    ]
+  },
+  {
+    "q": "What is a classic cardiovascular cause of a tearing, agonizing chest pain that radiates sharply to the interscapular region of the back?",
+    "a": "Aortic dissection",
+    "wrong": [
+      "Acute myocardial infarction",
+      "Acute pericarditis",
+      "Pulmonary embolism"
+    ]
+  },
+  {
+    "q": "Statistically, what represents the single most common cause of syncope in the general population?",
+    "a": "Simple fainting (vagal overactivity)",
+    "wrong": [
+      "Malignant cardiac arrhythmia",
+      "Generalized tonic-clonic seizure",
+      "Orthostatic hypotension"
+    ]
+  },
+  {
+    "q": "What is the most frequent clinical cause of an acute cough lasting less than 3 weeks?",
+    "a": "Upper respiratory tract infection (URTI)",
+    "wrong": [
+      "Gastroesophageal reflux disease (GERD)",
+      "ACE inhibitor use",
+      "Chronic sinusitis with postnasal drip"
+    ]
+  },
+  {
+    "q": "The production of green, purulent respiratory sputum is fundamentally driven by which cellular mechanism?",
+    "a": "Acute infection involving live neutrophils",
+    "wrong": [
+      "Chronic infection characterized by dead neutrophils",
+      "Allergic eosinophilic inflammation seen in asthma",
+      "Uncomplicated primary viral upper respiratory infection"
+    ]
+  },
+  {
+    "q": "The clinical finding of progressive hoarseness of voice accompanied by a non-explosive, bovine cough strongly indicates injury to which structure?",
+    "a": "Left recurrent laryngeal nerve",
+    "wrong": [
+      "Right recurrent laryngeal nerve",
+      "Main trunks of the vagus nerve",
+      "Phrenic nerve"
+    ]
+  },
+  {
+    "q": "A 20-year-old female presents with acute nausea, vomiting, and abdominal pain that initially started in the periumbilical region and subsequently shifted to the right lower quadrant (RLQ). This clinical sequence typically indicates:",
+    "a": "Appendicitis",
+    "wrong": [
+      "Biliary colic",
+      "Diverticulitis",
+      "Gastroenteritis"
+    ]
+  },
+  {
+    "q": "Abdominal pain that occurs intermittently, exhibiting a distinct wave-like, crescendo-decrescendo pattern of intensity, is best described as:",
+    "a": "Colicky",
+    "wrong": [
+      "Constant",
+      "Burning",
+      "Sharp"
+    ]
+  },
+  {
+    "q": "The clinical presentation of feculent vomiting is a hallmark diagnostic indicator for:",
+    "a": "Distal intestinal obstruction",
+    "wrong": [
+      "Proximal small intestine obstruction",
+      "Gastric outlet obstruction",
+      "Acute viral gastroenteritis"
+    ]
+  },
+  {
+    "q": "The appearance of distinctly pale stools paired with dark, tea-colored urine is highly characteristic of:",
+    "a": "Obstructive jaundice",
+    "wrong": [
+      "Hemolytic anemia",
+      "Uncomplicated acute hepatitis",
+      "Compensated liver cirrhosis"
+    ]
+  },
+  {
+    "q": "A patient presents to the clinic with pale stools and dark urine. Based on these excretory findings, what is the most likely pathophysiological diagnosis?",
+    "a": "Obstructive jaundice",
+    "wrong": [
+      "Hemolytic jaundice",
+      "Hepatocellular jaundice",
+      "Gilbert syndrome"
+    ]
+  },
+  {
+    "q": "A patient with established liver cirrhosis develops ascites. Diagnostic paracentesis reveals a Serum-Ascites Albumin Gradient (SAAG) greater than 1.1 g/dL. What is the precise underlying mechanism?",
+    "a": "Ascites following portal hypertension of the liver",
+    "wrong": [
+      "Peritoneal malignancy (exudative mechanism)",
+      "Pancreatic ascites (exudative mechanism)",
+      "Tuberculous peritonitis"
+    ]
+  },
+  {
+    "q": "Which of the following clinical features represents an explicit \"red flag\" when evaluating a patient with chronic constipation?",
+    "a": "Constipation that initially started at 25 years of age",
+    "wrong": [
+      "Constipation that responds well to mild osmotic laxatives",
+      "Constipation accompanied by rectal bleeding and unexplained weight loss",
+      "An isolated episode of constipation lasting less than 1 week"
+    ]
+  },
+  {
+    "q": "A patient with a heavy history of alcohol intake develops a distinct mousy or musty breath odor known as fetor hepaticus. This physical finding indicates:",
+    "a": "Liver failure",
+    "wrong": [
+      "Acute alcohol intoxication",
+      "Diabetic ketoacidosis",
+      "Severe uremia"
+    ]
+  },
+  {
+    "q": "The clinical detection of a sweet, fruity odor on a patient's breath is a key metabolic indicator for:",
+    "a": "Diabetic ketoacidosis",
+    "wrong": [
+      "Acute liver failure",
+      "Advanced uremia",
+      "Acute alcohol intoxication"
+    ]
+  },
+  {
+    "q": "A patient with uncontrolled diabetes mellitus presents with a painful, warm, and tender calf associated with localized soft pitting edema. What is the most likely diagnosis?",
+    "a": "Deep vein thrombosis (DVT)",
+    "wrong": [
+      "Myxedema",
+      "Lymphedema",
+      "Chronic venous insufficiency"
+    ]
+  },
+  {
+    "q": "Cyanosis that is clinically detectable in the lips, tongue, and tips of the fingers in the presence of warm peripheral extremities indicates:",
+    "a": "Central cyanosis due to a right-to-left shunt",
+    "wrong": [
+      "Peripheral cyanosis due to exaggerated vasoconstriction",
+      "Severe microcytic hypochromic anemia",
+      "Isolated Raynaud phenomenon"
+    ]
+  },
+  {
+    "q": "A patient presenting with fine hand tremors, warm moist skin, and prominent bilateral palmar erythema is most likely suffering from:",
+    "a": "Hyperthyroidism",
+    "wrong": [
+      "Hypothyroidism",
+      "Cushing syndrome",
+      "Parkinson disease"
+    ]
+  },
+  {
+    "q": "The classic sign of signficant thinning or loss of the outer one-third of the eyebrow hair is typically associated with:",
+    "a": "Hypothyroidism",
+    "wrong": [
+      "Hyperthyroidism",
+      "Cushing syndrome",
+      "Addison disease"
+    ]
+  },
+  {
+    "q": "The physical presence of prominent frontal bossing, a depressed nasal bridge, and a protruded maxilla describes which specific clinical facies?",
+    "a": "Thalassemic facies",
+    "wrong": [
+      "Acromegalic facies",
+      "Cushingoid facies",
+      "Marfanoid facies"
+    ]
+  },
+  {
+    "q": "In patients with Wilson disease, what is the pathognomonic, specific corneal finding observed on slit-lamp examination?",
+    "a": "Kayser-Fleischer ring",
+    "wrong": [
+      "Arcus senilis",
+      "Band keratopathy",
+      "Corneal ulceration"
+    ]
+  },
+  {
+    "q": "The deposition of hard, chalky white tophi around the helix of the ear is diagnostic for:",
+    "a": "Gout",
+    "wrong": [
+      "Rheumatoid arthritis",
+      "Advanced osteoarthritis",
+      "Juvenile rickets"
+    ]
+  },
+  {
+    "q": "A smooth, atrophic, glazed tongue configuration occurs characteristically in all of the following conditions EXCEPT:",
+    "a": "Geographic tongue",
+    "wrong": [
+      "Iron deficiency anemia",
+      "Vitamin B2 deficiency",
+      "Vitamin B3 deficiency"
+    ]
+  },
+  {
+    "q": "The visual finding of a distinct blue-gray line located along the margin of the gums is a classic indicator of:",
+    "a": "Lead poisoning",
+    "wrong": [
+      "Mercury poisoning",
+      "Severe chronic iron deficiency",
+      "Fluoride toxicity"
+    ]
+  },
+  {
+    "q": "A patient presenting with chronic fatigue and systemic hypotension displays a distinct brown hyperpigmentation of the buccal mucosa and palmar creases. What is the most likely diagnosis?",
+    "a": "Addison disease",
+    "wrong": [
+      "Hemochromatosis",
+      "Cushing syndrome",
+      "Neurofibromatosis"
+    ]
+  },
+  {
+    "q": "Apart from acute infectious mumps, which chronic metabolic or systemic state is specifically noted as a cause of bilateral parotid gland enlargement?",
+    "a": "Chronic liver disease",
+    "wrong": [
+      "Uncomplicated diabetes mellitus only",
+      "Isolated pulmonary sarcoidosis only",
+      "None of the above options are correct"
+    ]
+  },
+  {
+    "q": "Observing a patient instinctively assuming a \"tripod position\" during a physical assessment indicates which clinical scenario?",
+    "a": "An acute asthma or COPD exacerbation",
+    "wrong": [
+      "Decompensated congestive heart failure",
+      "Acute pulmonary embolism",
+      "An acute primary pneumothorax"
+    ]
+  },
+  {
+    "q": "When a patient presents with severe bilateral thenar muscle wasting, which peripheral nerve is chronically affected?",
+    "a": "Median nerve",
+    "wrong": [
+      "Radial nerve",
+      "Ulnar nerve",
+      "Musculocutaneous nerve"
+    ]
+  },
+  {
+    "q": "A positive window test (loss of the normal diamond-shaped space when opposing the dorsal surfaces of matching terminal phalanges) is a key physical sign of:",
+    "a": "Digital clubbing",
+    "wrong": [
+      "Koilonychia",
+      "Beau's lines",
+      "Onycholysis"
+    ]
+  },
+  {
+    "q": "A positive Tinel sign at the wrist is precisely described by which of the following patient sensations?",
+    "a": "An electric shock-like sensation elicited by lightly tapping over the palmar wrist crease",
+    "wrong": [
+      "Isolated numbness or paresthesia restricted to the little finger",
+      "Objective physical weakness during active thumb abduction maneuvers",
+      "A deep, burning mechanical pain produced during forced wrist flexion"
+    ]
+  },
+  {
+    "q": "A patient with chronic renal disease is noted to have distinctly pale proximal nail beds paired with a dark red or brown distal edge. This specific clinical finding is termed:",
+    "a": "Half-and-half nails (Lindsay nails)",
+    "wrong": [
+      "Terry nails",
+      "Beau's lines",
+      "Muehrcke lines"
+    ]
+  },
+  {
+    "q": "A patient with advanced chronic liver disease displays nails where 80% of the proximal nail bed is white with a very narrow distal pink edge. This finding is termed:",
+    "a": "Terry nails",
+    "wrong": [
+      "Leukonychia totalis",
+      "Half-and-half nails",
+      "Digital clubbing"
+    ]
+  },
+  {
+    "q": "The appearance of visible, pulsatile reddening and subsequent blanching at the capillary nail bed synchronous with the heartbeat (Quincke's sign) is a peripheral sign of:",
+    "a": "Aortic regurgitation",
+    "wrong": [
+      "Mitral stenosis",
+      "Essential systemic hypertension",
+      "Primary pulmonary hypertension"
+    ]
+  },
+  {
+    "q": "A flapping tremor (asterixis) elicited upon wrist extension is a classic neurological finding encountered in:",
+    "a": "Hepatic encephalopathy",
+    "wrong": [
+      "Parkinson disease",
+      "Primary cerebellar ataxia",
+      "Benign essential tremor"
+    ]
+  },
+  {
+    "q": "A patient presents with a history of progressively dry skin accompanied by a new, persistent hoarseness of voice. This clinical combination is most typically due to:",
+    "a": "Hypothyroidism",
+    "wrong": [
+      "Hyperthyroidism",
+      "Acromegaly",
+      "Cushing syndrome"
+    ]
+  }
+]
